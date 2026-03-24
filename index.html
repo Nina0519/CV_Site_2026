@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Kovacs | CV</title>
+  <meta name="description" content="CV website for Alex Kovacs - Data and Geospatial Engineer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top">AK</a>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn ghost" href="#contact">Hire Me</a>
+  </header>
+
+  <main id="top">
+    <section class="hero reveal">
+      <p class="eyebrow">Data + Geospatial Engineer</p>
+      <h1>Alex Kovacs</h1>
+      <p class="lead">
+        I build fast, reliable geospatial pipelines, satellite analytics workflows,
+        and production-ready tools that turn raw data into decisions.
+      </p>
+      <div class="hero-actions">
+        <a class="btn solid" href="#projects">View Work</a>
+        <a class="btn ghost" href="#contact">Contact</a>
+      </div>
+      <ul class="hero-meta">
+        <li>Budapest, Hungary</li>
+        <li>+36 30 123 4567</li>
+        <li>alex.kovacs@email.com</li>
+      </ul>
+    </section>
+
+    <section id="about" class="panel reveal">
+      <h2>Profile</h2>
+      <p>
+        Engineer with strong Python, remote sensing, and GIS foundations. Experienced in
+        designing tile-based satellite capture systems, automating processing pipelines,
+        and delivering practical tools for research and operations.
+      </p>
+      <div class="chips">
+        <span>Python</span>
+        <span>Google Earth Engine</span>
+        <span>QGIS</span>
+        <span>PostGIS</span>
+        <span>NumPy</span>
+        <span>Pandas</span>
+      </div>
+    </section>
+
+    <section id="experience" class="panel reveal stagger">
+      <h2>Experience</h2>
+      <article>
+        <div>
+          <h3>Geospatial Developer</h3>
+          <p class="meta">2024 - Present | Freelance</p>
+        </div>
+        <p>
+          Built automated map tile capture and mosaicing scripts, including metadata tracking,
+          offline fallback generation, and reproducible data export for analysis workflows.
+        </p>
+      </article>
+      <article>
+        <div>
+          <h3>Data Engineer Intern</h3>
+          <p class="meta">2023 - 2024 | Research Lab</p>
+        </div>
+        <p>
+          Created ETL scripts for geospatial datasets and improved data quality checks,
+          reducing manual validation time by 40% across monthly reporting cycles.
+        </p>
+      </article>
+    </section>
+
+    <section id="projects" class="panel reveal stagger">
+      <h2>Selected Projects</h2>
+      <article>
+        <h3>Hungary Satellite Tile Capture</h3>
+        <p>
+          Automated 1x1 km satellite tile generation with robust source fallback and JSON metadata.
+          Supports sample mode and full-country coverage.
+        </p>
+      </article>
+      <article>
+        <h3>Address-to-Mosaic Geolocation Tool</h3>
+        <p>
+          Converts text addresses into centered tile mosaics, enabling quick visual context
+          for urban planning and site analysis.
+        </p>
+      </article>
+      <article>
+        <h3>Parliament Area Temporal Comparison</h3>
+        <p>
+          Compared multi-date imagery around key city landmarks to inspect seasonal and
+          structural changes with scriptable workflows.
+        </p>
+      </article>
+    </section>
+
+    <section id="contact" class="panel reveal">
+      <h2>Contact</h2>
+      <p>Open to geospatial engineering, remote sensing, and data platform roles.</p>
+      <div class="contact-links">
+        <a href="mailto:alex.kovacs@email.com">alex.kovacs@email.com</a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 Alex Kovacs. Built with purpose.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
